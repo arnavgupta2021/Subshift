@@ -1,0 +1,6 @@
+Collecting sentencepiece
+  Downloading sentencepiece-0.2.1-cp313-cp313-win_amd64.whl.metadata (10 kB)
+Downloading sentencepiece-0.2.1-cp313-cp313-win_amd64.whl (1.1 MB)
+   ---------------------------------------- 1.1/1.1 MB 8.9 MB/s  0:00:00
+Installing collected packages: sentencepiece
+Successfully installed sentencepiece-0.2.1
